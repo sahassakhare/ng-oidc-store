@@ -1,0 +1,29 @@
+{
+  "name": "ng-oidc-store",
+  "version": "1.0.0",
+  "description": "Angular wrapper library for angular-auth-oidc-client with comprehensive refresh token and silent renewal capabilities",
+  "keywords": [
+    "angular",
+    "oidc",
+    "oauth2",
+    "authentication",
+    "refresh-token",
+    "silent-renewal",
+    "ngrx"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@angular/common": "^18.0.0",
+    "@angular/core": "^18.0.0",
+    "@angular/router": "^18.0.0",
+    "@ngrx/store": "^18.0.0",
+    "@ngrx/effects": "^18.0.0",
+    "angular-auth-oidc-client": "^18.0.0",
+    "rxjs": "^7.8.0"
+  },
+  "dependencies": {
+    "tslib": "^2.6.0"
+  },
+  "sideEffects": false
+}
